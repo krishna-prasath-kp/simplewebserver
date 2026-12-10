@@ -21,14 +21,23 @@ To develop a simple webserver to serve html pages and display the list of protoc
 ## PROCEDURE 
 
 1.Install Python on the computer and check it using the command python --version.
-2.Create a folder for the experiment and open it in a code editor like VS Code.
+
+2.Create a folder for the experiment and open it in a code editor like VS Code.\
+
 3.Create a new file named server.py inside the folder.
+
 3.Import the HTTPServer and BaseHTTPRequestHandler classes from the http.server module.
+
 4.Store the HTML code, which has the table of TCP/IP protocols layer by layer, in a variable named content.
+
 5.Create a class MyHandler that inherits from BaseHTTPRequestHandler.
+
 6.Inside the class, define the do_GET() method to send the response code 200, set the content type as text/html, and write the HTML content to the client.
+
 7.Create an HTTPServer object with the address ("", 8000) and the handler class, then start it using serve_forever().
+
 8.Run the program in the terminal using python server.py, then open http://127.0.0.1:8000 in the browser to see the output.
+
 9.Take screenshots of the browser output and the terminal, then stop the server using Ctrl + C.
 
 
