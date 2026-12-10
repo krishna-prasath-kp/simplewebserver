@@ -20,7 +20,8 @@ To develop a simple webserver to serve html pages and display the list of protoc
 
 ## PROGRAM:
 
-``` <!DOCTYPE html>
+```html
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -116,7 +117,9 @@ To develop a simple webserver to serve html pages and display the list of protoc
   </table>
 
 </body>
-</html>```
+</html>
+```
+
 
 ## OUTPUT:
 ![Browser output](Screenshot%202026-11-22%20135505.png)
