@@ -1,7 +1,12 @@
 # EX01 Developing a Simple Webserver
 
-## Name: Krishna Prasath
-## Register Number: 26017238
+Date : 30/09/2026
+
+Name: Krishna Prasath
+
+Register Number: 26017238
+
+Department : Information Technology
 
 ## AIM:
 To develop a simple webserver to serve html pages and display the list of protocols in TCP/IP Protocol Suite.
